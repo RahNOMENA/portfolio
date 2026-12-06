@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Nomeniavo Tojo Harena - Portfolio</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body class="intro-active">
+        <section class="intro" id="intro" aria-label="Bienvenue">
+            <img class="intro-photo" src="profile.png" alt="Photo de Nomeniavo Tojo Harena">
+            <button class="intro-button" id="voir-portfolio" type="button">Voir →</button>
+        </section>
+
+        <nav aria-hidden="true" inert>
+            <div class="wrap">
+                <div class="links">
+                    <a href="#parcours">Parcours</a>
+                    <a href="#competences">Compétences</a>
+                    <a href="#langues">Langues</a>
+                    <a href="#loisirs">Loisirs</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="portfolio" id="portfolio" aria-hidden="true" inert>
+        <header class="hero">
+            <div class="wrap">
+                <span class="badge">👋 Bienvenue sur mon portfolio✨</span>
+                <img class="profile-photo" src="profile.png" alt="Photo de Nomeniavo Tojo Harena">
+                <h1>RAHERIMANDIMBY<span>Nomeniavo Tojo Harena</span></h1>
+                <p>Étudiant en première année à l'EMIT. J'apprends à développer dans le domaine de l'informatique et je cherche des occasions de mettre mes compétences en pratique.</p>
+                <div class="cta">
+                  <a class="btn main" href="#contact">Me contacter</a>
+                </div>
+                <div class="stats">
+                  <div class="stat"><b>L1</b><small>Informatique</small></div>
+                    <div class="stat"><b>3</b><small>Langues</small></div>
+                    <div class="stat"><b>2026</b><small>Entrée à l'EMIT</small></div>
+                </div>
+            </div>
+        </header>
+
+        <main class="wrap">
+            <section id="parcours" class="reveal">
+                <h2>Parcours</h2>
+                <ul class="timeline">
+                    <li>
+                        <time>Depuis 2026</time>
+                        <strong>L1 en Informatique, parcours DA2I</strong>
+                        <span>Étudiant à l'EMIT</span>
+                    </li>
+                    <li>
+                        <time>2025-2026</time>
+                        <strong>Baccalauréat série D</strong>
+                        <span>Obtention du diplôme avec mention en 2026</span>
+                    </li>
+                    <li>
+                        <time>2022-2023</time>
+                        <strong>BEPC</strong>
+                        <span>Brevet d'Études du Premier Cycle</span>
+                    </li>
+                    <li>
+                        <time>2019-2020</time>
+                        <strong>CEPE</strong>
+                        <span>Certificat d'Études Primaires</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="competences" class="reveal">
+                <h2>Compétences</h2>
+                <div class="grid">
+                  <div class="card">
+                    <span class="ico">💻</span>
+                    <h3>Développeur junior</h3>
+                    <p>Je débute dans le développement (HTML, CSS, JavaScript) et je progresserai dans mes études.</p>
+                 </div>
+
+                 <div class="card">
+                    <span class="ico">📄</span>
+                    <h3>Informatique Bureautique</h3>
+                    <p>Certifié en informatique bureautique par CFEI en 2023.</p>
+                 </div>
+                </div>
+            </section>
+
+            <section id="langues" class="reveal">
+                <h2>Langues</h2>
+
+                <div class="lang">
+                   <div>Malagasy <span>Langue maternelle</span></div>
+                   <div class="bar"><i data-w="90"></i></div>
+                </div>
+
+                <div class="lang">
+                   <div>Français <span>Courant</span></div>
+                   <div class="bar"><i data-w="70"></i></div>
+                </div>
+
+                <div class="lang">
+                   <div>Anglais <span>Intermédiaire</span></div>
+                   <div class="bar"><i data-w="40"></i></div>
+                </div>
+            </section>
+
+           <section id="loisirs" class="reveal">
+            <h2>Loisirs</h2>
+            <ul class="pills">
+                <li>🏀 Basketball<p>Travail en équipe</p></li>
+                <li>🎮 Jeux vidéo<p>Apprendre la logique</p></li>
+                <li>📚 Lecture<p>Approfondir mes connaissances</p></li>
+            </ul>
+           </section>
+
+           <section id="contact" class="reveal contact">
+                <h2>Contact</h2>
+                <div class="grid">
+                  <a class="card" href="tel:+261384992817"><span>📞</span> +261 38 49 928 17
+                    <small>Appeler</small>
+                  </a>
+                 
+                  <a class="card" href="mailto:harenaraherimandimby@gmail.com"><span>✉️</span> harenaraherimandimby@gmail.com
+                    <small>Email</small>
+                  </a>
+
+                  <a class="card" href="https://www.facebook.com/Nomeniavo%20Tojo%20Harena" target="_blank" rel="noopener"><span>🔗</span>
+                    <small>Facebook</small>
+                    <b>Nomeniavo Tojo Harena</b>
+                  </a>
+                  <div class="card">
+                    <small>📍 Adresse</small>
+                    <b>Fianarantsoa, Madagascar</b>
+                  </div>
+                </div>
+           </section>
+
+        </main>
+
+        <footer>
+            <div class="wrap footer-content">
+               <p>©<span id="annee">©2026</span></p>
+                <span class="footer-verse">1 Corinthiens 15:58 🌱</span>
+            </div>
+        </footer>
+        </div>
+    </body>
+</html>
